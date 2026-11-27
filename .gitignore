@@ -21,6 +21,8 @@ sdist/
 var/
 wheels/
 share/python-wheels/
+dados/livros.csv
+dados/desempenho.csv
 *.egg-info/
 .installed.cfg
 *.egg
